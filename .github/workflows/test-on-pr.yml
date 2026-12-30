@@ -6,7 +6,7 @@ jobs:
   unit-test:
     name: Run unit tests and linting
 
-    runs-on: ${{ matrix.os }}
+    runs-on: ${{ matrix.os == 'ubuntu-latest' && vars.CI_LINUX_RUNNER || matrix.os }}
 
     strategy:
       fail-fast: false
@@ -52,7 +52,7 @@ jobs:
   e2e-tests:
     name: Run E2E tests
 
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
 
     strategy:
       fail-fast: false
