@@ -47,7 +47,7 @@
     "https-proxy-agent": "7.0.6",
     "ini": "6.0.0",
     "make-fetch-happen": "15.0.3",
-    "node-forge": "1.4.4",
+    "node-forge": "1.5.0",
     "npm-registry-fetch": "19.1.1",
     "semver": "7.8.6"
   },
